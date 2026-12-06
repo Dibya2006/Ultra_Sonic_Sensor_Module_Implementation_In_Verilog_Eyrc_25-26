@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Oct 13 23:50:53 2025
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : t1b_ultrasonic
+Top-level Entity Name : t1b_ultrasonic
+Family : Cyclone IV E
+Total logic elements : 133
+    Total combinational functions : 132
+    Dedicated logic registers : 63
+Total registers : 63
+Total pins : 25
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 4
+Total PLLs : 0
